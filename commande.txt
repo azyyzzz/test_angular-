@@ -1,0 +1,7 @@
+ng new test
+
+ng serve (ou bien la commande ng serve –open)
+
+
+ng generate service nomservice
+ng generate service rep\nomservice
